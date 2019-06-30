@@ -67,11 +67,12 @@ userInfo:{
      }
 
 }
+`
 
  
 
 ## RESPONSE
-
+`
  
 
 {
@@ -81,5 +82,5 @@ _id: ""
 token:""
 
 }
-
+`
 In mongodb will be stored as salt instead of password
