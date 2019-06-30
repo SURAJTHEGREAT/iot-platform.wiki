@@ -48,26 +48,19 @@ Arduino,Raspberry pi
 
  
 
-`# USER REGISTRATION
+# USER REGISTRATION
 
  ## REQUEST
 
- {
+`{
+  userInfo: {
+    username: "xyz",
+    email: "",
+    role: "",
+    password: ""
+  }
+}`
 
-userInfo:{
-
-     username: "xyz",
-
-     email : "",
-
-     role: "",
-
-     password:""
-
-     }
-
-}
-`
  
 
 ## RESPONSE
