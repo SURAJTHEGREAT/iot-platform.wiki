@@ -48,10 +48,10 @@ Arduino,Raspberry pi
 
  
 
-`# USER REGISTRATION
+# USER REGISTRATION
 
  ## REQUEST
-
+`
  {
 
 userInfo:{
@@ -67,12 +67,12 @@ userInfo:{
      }
 
 }
-`
 
+`
  
 
 ## RESPONSE
-`
+
  
 
 {
@@ -82,5 +82,5 @@ _id: ""
 token:""
 
 }
-`
+
 In mongodb will be stored as salt instead of password
