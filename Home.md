@@ -51,36 +51,35 @@ Arduino,Raspberry pi
 # USER REGISTRATION
 
  ## REQUEST
-`
- {
 
-userInfo:{
+` {`
 
-     username: "xyz",
+`userInfo:{`
 
-     email : "",
+     `username: "xyz",`
 
-     role: "",
+     `email : "",`
 
-     password:""
+     `role: "",`
 
-     }
+     `password:""`
 
-}
+     `}`
 
-`
- 
+`}`
+
+
 
 ## RESPONSE
 
  
 
-{
+`{`
 
-_id: ""
+`_id: ""`
 
-token:""
+`token:""`
 
-}
+`}`
 
 In mongodb will be stored as salt instead of password
